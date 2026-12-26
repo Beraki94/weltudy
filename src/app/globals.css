@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Bera Study Institutional Navy, White & Crimson Palette */
+  --bera-cream: #F4F7FA;          /* Cool ice-slate secondary surface (zero yellow/khaki) */
+  --bera-ivory: #FFFFFF;          /* Pure crisp white canvas & cards */
+  --bera-sand: #E2E8F0;           /* Crisp cool architectural hairline borders */
+  --bera-pine: #102A5C;           /* Royal Institutional Navy */
+  --bera-pine-dark: #091836;      /* Midnight Navy for hero, dark surfaces, and ink */
+  --bera-terracotta: #CA522F;     /* Warm editorial terracotta accent for primary CTAs */
+  --bera-terracotta-dark: #A63D1D;/* Deep terracotta hover */
+  --bera-sage: #475569;           /* Clean slate-600 body & muted ink */
+  --bera-sage-soft: #EBF1FA;      /* Soft ice-navy tint for icon badges */
+  --bera-clay-soft: #FDF1ED;      /* Crisp soft terracotta tint for light callouts */
+
+  /* RGB channels for Tailwind opacity modifiers (e.g. bg-bera-pine/10) */
+  --bera-cream-rgb: 244 247 250;
+  --bera-ivory-rgb: 255 255 255;
+  --bera-sand-rgb: 226 232 240;
+  --bera-pine-rgb: 16 42 92;
+  --bera-pine-dark-rgb: 9 24 54;
+  --bera-terracotta-rgb: 202 82 47;
+  --bera-terracotta-dark-rgb: 166 61 29;
+  --bera-sage-rgb: 71 85 105;
+  --bera-sage-soft-rgb: 235 241 250;
+  --bera-clay-soft-rgb: 253 241 237;
+}
+
+@layer base {
+  html, body {
+    background-color: var(--bera-ivory);
+    color: var(--bera-pine-dark);
+    @apply antialiased;
+    overflow-x: hidden;
+    overflow-x: clip;
+    max-width: 100vw;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-jakarta), system-ui, sans-serif;
+  }
+
+  .font-editorial {
+    font-family: var(--font-fraunces), Georgia, serif;
+  }
+
+  ::selection {
+    background-color: var(--bera-terracotta);
+    color: #ffffff;
+  }
+}
+
+/* Custom warm editorial scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bera-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--bera-pine);
+}
+
+/* Infinite Marquee Carousel */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 110s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: marquee-reverse 110s linear infinite;
+}
+
+.animate-marquee-reverse:hover {
+  animation-play-state: paused;
+}
+
+/* Top Announcement Infinite Ticker */
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: marquee 38s linear infinite;
+}
+
+.animate-ticker:hover,
+.animate-ticker:focus-within {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-reverse,
+  .animate-ticker,
+  .animate-float-slow {
+    animation: none;
+  }
+}
+
+/* Gentle floating motion for persistent conversion CTA */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 3.8s ease-in-out infinite;
+}
+
+.animate-float-slow:hover {
+  animation-play-state: paused;
+}
+
+/* Hide scrollbar for clean carousel containers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ============================================================
+   BERA STUDY GEOMETRIC SURFACE PATTERNS
+   ============================================================ */
+
+/* 1. Hero-only Pattern: Seamless Interlocking Geometric Circle Lattice */
+.bg-pattern-hero {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='none' stroke='rgba(255,255,255,0.06)' stroke-width='0.9'/%3E%3Ccircle cx='0' cy='0' r='32' fill='none' stroke='rgba(255,255,255,0.05)' stroke-width='0.9'/%3E%3Ccircle cx='64' cy='0' r='32' fill='none' stroke='rgba(255,255,255,0.05)' stroke-width='0.9'/%3E%3Ccircle cx='0' cy='64' r='32' fill='none' stroke='rgba(255,255,255,0.05)' stroke-width='0.9'/%3E%3Ccircle cx='64' cy='64' r='32' fill='none' stroke='rgba(255,255,255,0.05)' stroke-width='0.9'/%3E%3Ccircle cx='32' cy='32' r='1.35' fill='rgba(252,211,77,0.24)'/%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+/* 2. PageHeader Pattern: Concentric Geometric Rings + Center Nodes */
+.bg-pattern-pageheader {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Ccircle cx='28' cy='28' r='22' fill='none' stroke='rgba(255,255,255,0.06)' stroke-width='0.9'/%3E%3Ccircle cx='28' cy='28' r='11' fill='none' stroke='rgba(255,255,255,0.045)' stroke-width='0.8'/%3E%3Ccircle cx='28' cy='28' r='1.3' fill='rgba(252,211,77,0.24)'/%3E%3C/svg%3E");
+  background-size: 56px 56px;
+}
+
+/* 3. Light Section Pattern: Diagonal Diamond Lattice + Navy Nodes */
+.bg-pattern-section-dots {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='M18 0L36 18L18 36L0 18Z' fill='none' stroke='rgba(16,42,92,0.055)' stroke-width='1'/%3E%3Ccircle cx='18' cy='18' r='1.25' fill='rgba(16,42,92,0.16)'/%3E%3C/svg%3E");
+  background-size: 36px 36px;
+}
+
+/* 4. Dark & Terracotta Section Pattern: Diagonal Diamond Lattice + Gold Nodes */
+.bg-pattern-banner-contour {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='M18 0L36 18L18 36L0 18Z' fill='none' stroke='rgba(255,255,255,0.065)' stroke-width='1'/%3E%3Ccircle cx='18' cy='18' r='1.25' fill='rgba(252,211,77,0.22)'/%3E%3C/svg%3E");
+  background-size: 36px 36px;
+}

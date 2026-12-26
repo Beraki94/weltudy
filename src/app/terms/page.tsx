@@ -1,0 +1,259 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import PageHeader from '@/components/PageHeader';
+import {
+  Scale,
+  CheckCircle2,
+  AlertCircle,
+  FileCheck2,
+  GraduationCap,
+  Building2,
+  ShieldCheck,
+  Mail,
+  Phone,
+  MessageSquare,
+  MapPin,
+  ArrowRight
+} from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'Terms of Service | China Study Advisory | Weltudy',
+  description: 'Clear, transparent terms governing Chinese university admissions guidance, scholarship support, and visa preparation by weltudy.com.',
+  keywords: [
+    'Weltudy terms of service',
+    'China admissions advisory terms Nigeria Africa',
+    'weltudy.com terms',
+  ],
+  alternates: {
+    canonical: '/terms',
+  },
+  openGraph: {
+    title: 'Terms of Service | Weltudy',
+    description: 'Clear, transparent terms governing Chinese university admissions guidance, scholarship support, and visa preparation by Weltudy.',
+    url: 'https://weltudy.com/terms',
+    siteName: 'Weltudy',
+    locale: 'en_US',
+    alternateLocale: ['en_NG', 'fr_FR'],
+    type: 'website',
+    images: [
+      {
+        url: '/homeImage/weltudy-home-banner.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Weltudy — Terms of Service',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Terms of Service | Weltudy',
+    description: 'Transparent terms for China university admissions and scholarship advisory.',
+    images: ['/homeImage/weltudy-home-banner.jpg'],
+  },
+};
+
+export default function TermsPage() {
+  return (
+    <>
+      <Header />
+      <main className="min-h-screen bg-white sm:bg-bera-cream">
+        <PageHeader
+          variant="workspace"
+          eyebrow="Terms &amp; Guidelines"
+          title="Terms of Service"
+          description="Clear guidelines governing student admissions guidance, scholarship applications, and visa counseling."
+          breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Terms of Service' }]}
+        />
+
+        <section className="py-0 sm:py-12 max-w-4xl mx-auto px-0 sm:px-6 lg:px-8">
+          <div className="bg-bera-ivory rounded-none sm:rounded-3xl px-4 py-8 sm:p-10 border-b sm:border border-bera-sand sm:shadow-soft space-y-8">
+            
+            {/* Section Tag Header */}
+            <div className="border-b border-slate-100 pb-6">
+              <span className="text-xs font-bold uppercase tracking-wider text-brand-pink block mb-1">
+                TERMS OF SERVICE &amp; ADVISORY AGREEMENT
+              </span>
+              <h2 className="text-xl sm:text-3xl font-extrabold text-brand-dark tracking-tight">
+                Advisory Standards &amp; Student Service Guidelines
+              </h2>
+              <p className="text-sm text-slate-500 font-medium mt-1">
+                Terms reviewed and applicable for the <strong>2026/2027 China admissions cycle</strong>.
+              </p>
+            </div>
+
+            {/* 1. Scope of Educational Advisory Services */}
+            <div className="space-y-3">
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-xl bg-brand-pink/10 text-brand-pink flex items-center justify-center font-bold flex-shrink-0">
+                  <GraduationCap size={16} />
+                </div>
+                <h3 className="text-lg sm:text-xl font-bold text-brand-dark">
+                  Scope of Educational Advisory Services
+                </h3>
+              </div>
+              <div className="pl-10 space-y-2">
+                <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
+                  <strong>Weltudy</strong> provides structured educational counseling focused on Nigerian students first — while welcoming West African and international applicants seeking admission to Chinese universities.
+                </p>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  Our advisory covers university program matching (Bachelor’s, Master’s, PhD, MBBS, Chinese Language, and Foundation pathways), CSCA examination preparation guidance, Chinese Government (CSC Type A/B), provincial, municipal, and university scholarship evaluations, as well as step-by-step document attestation roadmaps.
+                </p>
+              </div>
+            </div>
+
+            {/* 2. University Admissions & Sovereign Discretion */}
+            <div className="space-y-3 pt-4 border-t border-slate-100">
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-xl bg-brand-green/10 text-brand-green flex items-center justify-center font-bold flex-shrink-0">
+                  <Building2 size={16} />
+                </div>
+                <h3 className="text-lg sm:text-xl font-bold text-brand-dark">
+                  University Admissions &amp; Sovereign Discretion
+                </h3>
+              </div>
+              <div className="pl-10 space-y-3">
+                <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
+                  Weltudy provides strategic document review, university portal submissions, and interview preparation. However, the final granting of an admission offer, scholarship coverage (such as full scholarship vs. partial tuition waiver), and student visa issuance (X1 or X2 visa) rests solely under the sovereign authority of Chinese university admissions committees, the China Scholarship Council, and the Chinese Embassy or Consulate in the applicant&apos;s country.
+                </p>
+                <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200/80 text-xs sm:text-sm text-amber-900 font-medium flex items-start gap-3 mt-2">
+                  <AlertCircle size={18} className="text-amber-700 flex-shrink-0 mt-0.5" />
+                  <span>
+                    <strong>Strict Ethical Standard:</strong> No educational advisory can legitimately guarantee a visa or university scholarship award. Weltudy strictly prohibits deceptive &ldquo;guaranteed visa&rdquo; claims.
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            {/* 3. Applicant Responsibilities & Document Authenticity */}
+            <div className="space-y-3 pt-4 border-t border-slate-100">
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-xl bg-brand-purple/10 text-brand-purple flex items-center justify-center font-bold flex-shrink-0">
+                  <FileCheck2 size={16} />
+                </div>
+                <h3 className="text-lg sm:text-xl font-bold text-brand-dark">
+                  Applicant Responsibilities &amp; Document Authenticity
+                </h3>
+              </div>
+              <div className="pl-10 space-y-2">
+                <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
+                  Applicants and their financial sponsors warrant that all submitted educational transcripts (WAEC/NECO SSCE, IJMB/A-Levels, Baccalauréat, Bachelor’s), diploma certificates, Foreigner Physical Examination forms, police clearance reports, and financial solvency statements provided to Weltudy are authentic, verifiable, and unaltered.
+                </p>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  Submitting forged or tampered documents results in immediate cancellation of advisory support, forfeiture of service records, and reporting to relevant university admission departments.
+                </p>
+              </div>
+            </div>
+
+            {/* 4. Direct Communication & No Web Database */}
+            <div className="space-y-3 pt-4 border-t border-slate-100">
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-xl bg-bera-sageSoft text-bera-pine flex items-center justify-center font-bold flex-shrink-0">
+                  <ShieldCheck size={16} />
+                </div>
+                <h3 className="text-lg sm:text-xl font-bold text-brand-dark">
+                  Direct Verification &amp; No Public Web Portal
+                </h3>
+              </div>
+              <div className="pl-10 space-y-2">
+                <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
+                  This website does not operate an open student database, public account portal, or cloud data repository.
+                </p>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  Consultation intake, document assessments, and visa coordination are handled directly through our verified channels: official email (<a href="mailto:info@weltudy.com" className="text-brand-pink font-bold hover:underline">info@weltudy.com</a>), Nigeria WhatsApp (<a href="https://wa.me/2348164922655" target="_blank" rel="noopener noreferrer" className="text-brand-green font-bold hover:underline">+234 0816 492 2655</a>), or China Desk WhatsApp/WeChat (<a href="https://wa.me/8613060850167" target="_blank" rel="noopener noreferrer" className="text-brand-green font-bold hover:underline">+86 130 6085 0167</a>).
+                </p>
+              </div>
+            </div>
+
+            {/* 5. Tuition Estimates & University Fees */}
+            <div className="space-y-3 pt-4 border-t border-slate-100">
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-xl bg-amber-500/10 text-amber-600 flex items-center justify-center font-bold flex-shrink-0">
+                  <Scale size={16} />
+                </div>
+                <h3 className="text-lg sm:text-xl font-bold text-brand-dark">
+                  Tuition Estimates &amp; Living Cost Planning
+                </h3>
+              </div>
+              <div className="pl-10 space-y-2">
+                <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
+                  Tuition ranges and living expense estimates published on this site are indicative planning benchmarks in RMB to help families plan realistic budgets before applying.
+                </p>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  Official university tuition, dormitory accommodation fees, and mandatory health insurance must always be confirmed on the official admission notice and JW202/DQ form issued by the Chinese institution for your specific intake year.
+                </p>
+              </div>
+            </div>
+
+            {/* 6. Service Roadmap & Written Agreements */}
+            <div className="space-y-3 pt-4 border-t border-slate-100">
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-xl bg-bera-pine/10 text-bera-pine flex items-center justify-center font-bold flex-shrink-0">
+                  <CheckCircle2 size={16} />
+                </div>
+                <h3 className="text-lg sm:text-xl font-bold text-brand-dark">
+                  Counseling Roadmap &amp; Written Agreements
+                </h3>
+              </div>
+              <div className="pl-10 space-y-2">
+                <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
+                  Initial profile assessments and preliminary eligibility checks are provided completely free of charge to prospective students.
+                </p>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  Formal university processing and visa guidance are governed by clear, transparent service agreements detailing application milestones, university application fees, and pre-departure support without hidden surcharges.
+                </p>
+              </div>
+            </div>
+
+            {/* Contact Weltudy Box */}
+            <div className="pt-6 border-t border-slate-100">
+              <div className="p-6 rounded-2xl sm:rounded-3xl bg-bera-cream/70 border border-bera-sand space-y-4">
+                <h4 className="font-extrabold text-base text-brand-dark">
+                  Contact Weltudy
+                </h4>
+                <div className="grid sm:grid-cols-2 gap-3 text-xs sm:text-sm font-semibold text-slate-700">
+                  <div className="flex items-center gap-2">
+                    <Phone size={15} className="text-brand-green flex-shrink-0" />
+                    <span>Nigeria Hotline: <a href="tel:+2348164922655" className="hover:text-brand-pink">+234 0816 492 2655</a></span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <MessageSquare size={15} className="text-brand-green flex-shrink-0" />
+                    <span>China Desk (WA &amp; WeChat): <a href="https://wa.me/8613060850167" target="_blank" rel="noopener noreferrer" className="hover:text-brand-green">+86 130 6085 0167</a></span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Mail size={15} className="text-brand-pink flex-shrink-0" />
+                    <span>Email: <a href="mailto:info@weltudy.com" className="hover:text-brand-pink">info@weltudy.com</a></span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <MapPin size={15} className="text-brand-purple flex-shrink-0" />
+                    <span>Nigeria &amp; Africa Admissions Desk</span>
+                  </div>
+                </div>
+
+                <div className="pt-2 flex flex-col sm:flex-row gap-3">
+                  <Link
+                    href="/contact"
+                    className="px-6 py-2.5 rounded-full bg-brand-dark text-white text-xs font-bold hover:bg-brand-pink transition-all inline-flex items-center justify-center gap-1.5"
+                  >
+                    <span>Request Free Consultation</span>
+                    <ArrowRight size={13} />
+                  </Link>
+                  <Link
+                    href="/how-we-check"
+                    className="px-6 py-2.5 rounded-full bg-white border border-slate-200 text-slate-700 text-xs font-bold hover:border-brand-green transition-all text-center"
+                  >
+                    How We Check Information
+                  </Link>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+      </main>
+      <Footer />
+    </>
+  );
+}
